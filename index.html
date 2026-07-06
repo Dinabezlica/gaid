@@ -4,6 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Как понять, за что тебе заплатят</title>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110445965', 'ym');
+    ym(110445965, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/110445965" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
 
@@ -35,7 +47,6 @@
     min-height: 100vh;
   }
 
-  /* PROGRESS */
   #progress-bar {
     position: fixed; top: 0; left: 0;
     height: 2px; width: 0%;
@@ -43,7 +54,6 @@
     z-index: 100; transition: width 0.3s ease;
   }
 
-  /* NAV */
   nav {
     position: fixed; top: 0; left: 0; right: 0;
     padding: 18px 44px;
@@ -63,7 +73,6 @@
   .nav-dot.active { background: var(--gold); border-color: var(--gold); }
   .nav-dot.done { background: #3a3836; border-color: #3a3836; }
 
-  /* SECTIONS */
   .section {
     min-height: 100vh; display: flex; flex-direction: column; justify-content: center;
     padding: 120px 44px 80px; max-width: 800px; margin: 0 auto;
@@ -87,7 +96,6 @@
   }
   .cta-section.visible { opacity: 1; transform: translateY(0); }
 
-  /* EYEBROW */
   .eyebrow {
     font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
     color: var(--text-muted); margin-bottom: 24px;
@@ -95,7 +103,6 @@
   }
   .eyebrow::before { content: ''; display: block; width: 28px; height: 1px; background: var(--gold); }
 
-  /* HEADINGS */
   h1 {
     font-size: clamp(42px, 7vw, 74px); font-weight: 800;
     line-height: 1.04; letter-spacing: -0.025em; color: var(--text);
@@ -110,10 +117,8 @@
 
   .subtitle { color: var(--text-muted); font-size: 17px; margin-top: 18px; max-width: 460px; line-height: 1.6; }
   .lead { color: var(--text-muted); font-size: 16px; max-width: 560px; margin-bottom: 36px; line-height: 1.72; }
-
   .step-num { font-size: 11px; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase; margin-bottom: 14px; }
 
-  /* ── HERO NOTIFICATION CARD ── */
   .notif-card {
     background: #1c1b1a; border: 1px solid var(--border);
     border-radius: 16px; padding: 20px 22px;
@@ -144,15 +149,11 @@
   .notif-tags { margin-top: 10px; display: flex; gap: 8px; }
   .ntag { font-size: 11px; color: var(--gold); }
 
-  /* ── HERO MINI-PRODUCT CARDS ── */
-  .mini-products {
-    display: flex; gap: 14px; margin-top: 48px; flex-wrap: wrap;
-  }
+  .mini-products { display: flex; gap: 14px; margin-top: 48px; flex-wrap: wrap; }
   .mp-card {
     background: var(--bg2); border: 1px solid var(--border);
     border-radius: 14px; padding: 18px 20px;
-    width: 220px; flex-shrink: 0;
-    position: relative; overflow: hidden;
+    width: 220px; flex-shrink: 0; position: relative; overflow: hidden;
   }
   .mp-card.purple { background: var(--lavender-bg); border-color: rgba(184,176,212,0.18); }
   .mp-card-icon {
@@ -169,15 +170,11 @@
   .mp-name { font-weight: 700; font-size: 14px; line-height: 1.3; margin-bottom: 5px; }
   .mp-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
   .mp-tags { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
-  .mptag {
-    font-size: 10px; padding: 2px 8px; border-radius: 20px;
-    background: rgba(255,255,255,0.05); color: var(--text-muted);
-  }
+  .mptag { font-size: 10px; padding: 2px 8px; border-radius: 20px; background: rgba(255,255,255,0.05); color: var(--text-muted); }
   .mptag.g { background: rgba(109,184,154,0.1); color: var(--green); }
   .mptag.l { background: rgba(184,176,212,0.1); color: var(--lavender); }
   .mptag.solid { background: #252322; color: var(--text-muted); }
 
-  /* ── ABOUT / CASE ── */
   .about-body { margin-bottom: 32px; }
   .about-body p { color: var(--text-muted); font-size: 16px; line-height: 1.75; margin-bottom: 14px; }
   .about-body p strong { color: var(--text); }
@@ -199,19 +196,6 @@
   .case-meta { font-size: 11px; color: var(--text-muted); }
   .case-result { font-size: 11px; font-weight: 700; color: var(--gold); }
 
-  .author-block {
-    display: flex; align-items: center; gap: 14px; margin-top: 12px;
-  }
-  .author-avatar {
-    width: 40px; height: 40px; border-radius: 50%;
-    background: linear-gradient(135deg, #C9A96E 0%, #6b4e2a 100%);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 15px; font-weight: 800; color: #111; flex-shrink: 0;
-  }
-  .author-name { font-weight: 700; font-size: 15px; }
-  .author-desc { font-size: 13px; color: var(--text-muted); }
-
-  /* ── STEP 1 QUESTIONS ── */
   .q-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; }
   .q-item {
     background: var(--bg2); border: 1px solid var(--border);
@@ -227,21 +211,16 @@
   }
   .q-text { font-size: 16px; line-height: 1.6; }
 
-  /* ── STEP 2 ACTION LIST ── */
   .action-list { display: flex; flex-direction: column; gap: 14px; margin-bottom: 36px; }
   .action-item {
     background: var(--bg2); border: 1px solid var(--border);
     border-radius: 12px; padding: 20px 22px;
     display: flex; gap: 16px;
   }
-  .action-num {
-    font-size: 11px; font-weight: 700; color: var(--gold);
-    letter-spacing: 0.1em; width: 18px; flex-shrink: 0; margin-top: 2px;
-  }
+  .action-num { font-size: 11px; font-weight: 700; color: var(--gold); letter-spacing: 0.1em; width: 18px; flex-shrink: 0; margin-top: 2px; }
   .action-title { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
   .action-sub { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
 
-  /* TABLE */
   .compare-table { width: 100%; border-collapse: collapse; margin: 0 0 28px; font-size: 14px; }
   .compare-table th {
     text-align: left; padding: 10px 16px;
@@ -254,7 +233,6 @@
   .strong { color: var(--text); }
   .strong::before { content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--green); margin-right: 8px; vertical-align: middle; }
 
-  /* ── FORMAT CARDS ── */
   .format-cards { display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; }
   .format-card {
     border: 1px solid var(--border); border-radius: 14px;
@@ -282,15 +260,12 @@
   .format-price-col .amt { font-weight: 800; font-size: 16px; white-space: nowrap; }
   .format-price-col .unit { font-size: 11px; color: var(--text-muted); }
   .ftags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
-  .ftag {
-    font-size: 11px; padding: 2px 9px; border-radius: 20px;
-  }
+  .ftag { font-size: 11px; padding: 2px 9px; border-radius: 20px; }
   .ftag.g { background: rgba(109,184,154,0.1); color: var(--green); }
   .ftag.l { background: rgba(184,176,212,0.12); color: var(--lavender); }
   .ftag.gd { background: rgba(201,169,110,0.1); color: var(--gold); }
   .ftag.s { background: #222120; color: var(--text-muted); }
 
-  /* TIP */
   .tip {
     background: rgba(201,169,110,0.05); border: 1px solid rgba(201,169,110,0.12);
     border-radius: 12px; padding: 18px 20px; margin-top: 4px;
@@ -299,11 +274,7 @@
   .tip-text { font-size: 14px; color: var(--text-muted); line-height: 1.7; }
   .tip-text strong { color: var(--text); }
 
-  /* MYTH TABLE */
-  .myth-rows {
-    border: 1px solid var(--border); border-radius: 14px;
-    overflow: hidden; margin-bottom: 28px;
-  }
+  .myth-rows { border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin-bottom: 28px; }
   .myth-row { display: grid; grid-template-columns: 1fr 1fr; background: var(--bg2); }
   .myth-row + .myth-row { border-top: 1px solid var(--border); }
   .myth-left {
@@ -314,7 +285,6 @@
   .myth-right { padding: 18px 20px; font-size: 14px; line-height: 1.6; }
   .myth-right strong { color: var(--gold); }
 
-  /* NAV BUTTON */
   .next-btn {
     margin-top: 36px; display: inline-flex; align-items: center; gap: 10px;
     background: transparent; border: 1px solid #303030; color: var(--text);
@@ -324,7 +294,6 @@
   }
   .next-btn:hover { border-color: var(--gold); color: var(--gold); }
 
-  /* CTA */
   .cta-box {
     background: var(--bg2); border: 1px solid var(--border);
     border-radius: 20px; padding: 48px 44px; position: relative; overflow: hidden;
@@ -337,15 +306,21 @@
   .cta-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
   .cta-title { font-weight: 800; font-size: clamp(22px, 4vw, 34px); letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 10px; }
   .cta-note { font-size: 15px; color: var(--text-muted); margin-bottom: 24px; line-height: 1.6; }
-  .cta-price { font-size: 54px; font-weight: 800; color: var(--gold); letter-spacing: -0.04em; line-height: 1; margin-bottom: 6px; }
+  .cta-price { font-size: 54px; font-weight: 800; color: var(--gold); letter-spacing: -0.04em; line-height: 1; margin-bottom: 4px; }
   .cta-price-note { font-size: 13px; color: var(--text-muted); margin-bottom: 32px; }
-  .cta-list { list-style: none; text-align: left; display: inline-block; margin-bottom: 36px; }
+  .cta-access { font-size: 12px; color: var(--gold); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 28px; }
+  .cta-list { list-style: none; text-align: left; display: inline-block; margin-bottom: 28px; }
   .cta-list li {
     padding: 9px 0; font-size: 15px; display: flex; align-items: flex-start;
     gap: 12px; color: var(--text-muted); border-bottom: 1px solid var(--border);
   }
   .cta-list li:last-child { border-bottom: none; }
   .cta-list li::before { content: ''; display: block; width: 4px; height: 4px; border-radius: 50%; background: var(--gold); flex-shrink: 0; margin-top: 9px; }
+  .cta-format {
+    background: var(--bg3); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px 18px; margin-bottom: 28px;
+    font-size: 14px; color: var(--text-muted); line-height: 1.6; text-align: left;
+  }
   .cta-btn {
     display: inline-block; background: var(--gold); color: #111;
     font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 16px;
@@ -358,7 +333,53 @@
   .author-footer { text-align: center; margin-top: 48px; color: var(--text-muted); font-size: 14px; }
   .author-footer strong { display: block; color: var(--text); font-size: 16px; font-weight: 700; margin-bottom: 4px; }
 
-  /* MOBILE */
+  /* ── HERO GRID ── */
+  #hero {
+    max-width: 1100px;
+    justify-content: center;
+  }
+
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+    width: 100%;
+  }
+
+  .hero-left { display: flex; flex-direction: column; }
+
+  .hero-right {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero-right .notif-card { max-width: 100%; }
+  .hero-right .mini-products { flex-direction: column; margin-top: 0; }
+  .hero-right .mp-card { width: 100%; }
+
+  .hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+  .hero-meta-item { font-size: 13px; color: var(--text-muted); }
+  .hero-meta-dot {
+    width: 3px; height: 3px; border-radius: 50%;
+    background: var(--text-muted); flex-shrink: 0;
+  }
+
+  @media (max-width: 860px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    #hero { max-width: 800px; }
+  }
+
   @media (max-width: 600px) {
     nav { padding: 14px 20px; }
     .section, #hero, .cta-section { padding: 100px 20px 60px; }
@@ -394,11 +415,24 @@
 
 <!-- ═══════════ HERO ═══════════ -->
 <div id="hero">
-  <div class="eyebrow">Гайд</div>
-  <h1>Как понять,<br>за что тебе<br><em>заплатят</em></h1>
-  <p class="subtitle">И запустить первый онлайн-продукт без вложений и без показа лица.</p>
+  <div class="hero-inner">
 
-  <div class="notif-card">
+    <!-- ЛЕВАЯ КОЛОНКА -->
+    <div class="hero-left">
+      <div class="eyebrow" style="margin-bottom: 20px;">Гайд</div>
+      <h1>Как понять,<br>за что тебе<br><em>заплатят</em></h1>
+      <p class="subtitle">И запустить первый онлайн-продукт без вложений и без показа лица.</p>
+      <div class="hero-meta">
+        <span class="hero-meta-item">Продюсер и наставник по запускам</span>
+        <span class="hero-meta-dot"></span>
+        <span class="hero-meta-item">100+ запусков изнутри</span>
+      </div>
+      <button class="next-btn" onclick="scrollToSection('about')" style="margin-top: 32px;">Начать гайд &nbsp;→</button>
+    </div>
+
+    <!-- ПРАВАЯ КОЛОНКА -->
+    <div class="hero-right">
+      <div class="notif-card">
     <div class="notif-icon-box">
       <svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
     </div>
@@ -442,9 +476,8 @@
     </div>
   </div>
 
-  <button class="next-btn" onclick="scrollToSection('about')">
-    Начать гайд &nbsp;→
-  </button>
+    </div><!-- /hero-right -->
+  </div><!-- /hero-inner -->
 </div>
 
 <!-- ═══════════ ABOUT ═══════════ -->
@@ -454,14 +487,19 @@
 
   <div class="about-body">
     <p>Ты консультируешь подруг бесплатно. Тебя спрашивают — и ты объясняешь. Но вопрос <strong>«что мне продавать»</strong> всё равно висит.</p>
-    <p>Не потому что ответа нет. А потому что непонятно, как из «я умею» сделать продукт, за который заплатят. Именно это разбирает гайд.</p>
+    <p>Может, у тебя уже есть блог. Может — просто отвечаешь в переписках. Неважно. Дело не в размере аудитории — дело в том, что знание до сих пор нигде не оформлено в продукт. Именно это разбирает гайд.</p>
   </div>
 
-  <div class="eyebrow" style="margin-bottom: 16px;">Про меня — коротко</div>
-  <h2 style="font-size: clamp(22px, 3.5vw, 32px); margin-bottom: 20px;">Вопрос не в теме. Вопрос — в упаковке.</h2>
+  <button class="next-btn" onclick="scrollToSection('author')">Дальше &nbsp;→</button>
+</div>
 
-  <p style="color: var(--text-muted); font-size: 15px; line-height: 1.75; margin-bottom: 20px;">
-    Я Диана, техспец и наставник по запускам онлайн-продуктов. За 5 лет — <strong style="color: var(--text);">100+ запусков изнутри</strong>. Разные ниши, разные точки старта, разные форматы.
+<!-- ═══════════ AUTHOR ═══════════ -->
+<div class="section" id="author">
+  <div class="eyebrow">Про меня — коротко</div>
+  <h2>Вопрос не в теме. Вопрос — <em>в упаковке.</em></h2>
+
+  <p style="color: var(--text-muted); font-size: 16px; line-height: 1.75; margin-bottom: 24px;">
+    Я Диана, продюсер и наставник по запускам онлайн-продуктов. За 5 лет — <strong style="color: var(--text);">100+ запусков изнутри</strong>. Разные ниши, разные точки старта, разные форматы.
   </p>
 
   <div class="case-block">
@@ -552,16 +590,16 @@
     </thead>
     <tbody>
       <tr>
-        <td class="weak">Женщины, которые хотят похудеть</td>
-        <td class="strong">Молодая мама после родов, не знает что есть при ГВ</td>
+        <td class="weak">Мамы, которые хотят зарабатывать</td>
+        <td class="strong">Мама с блогом на 500–800 подписчиков, которая ведёт закрытый чат подруг по организации быта — но ни разу не продавала</td>
       </tr>
       <tr>
-        <td class="weak">Те, кто хочет зарабатывать</td>
-        <td class="strong">Педагог в декрете, хочет давать онлайн-консультации</td>
+        <td class="weak">Эксперты, которые хотят выйти в онлайн</td>
+        <td class="strong">Нутрициолог, которая два года бесплатно консультирует в директе, но так и не собрала это в продукт</td>
       </tr>
       <tr>
-        <td class="weak">Люди с животными</td>
-        <td class="strong">Хозяева экзотических животных, которым не подходит стандартная ветеринария</td>
+        <td class="weak">Женщины, которые интересуются исламом</td>
+        <td class="strong">Мусульманка, которая ведёт кружок сестёр офлайн и хочет перенести знания в онлайн-формат</td>
       </tr>
     </tbody>
   </table>
@@ -641,7 +679,7 @@
 
   <div class="tip">
     <div class="tip-label">Главное правило</div>
-    <div class="tip-text">Выбирай не формат, который кажется «солидным» — а тот, который <strong>сделаешь до конца этой недели</strong>. На 40+ запусках я видела одно: несовершенный продукт, который вышел и продаётся, зарабатывает. Идеальный, который три месяца доделывается — нет.</div>
+    <div class="tip-text">Выбирай не формат, который кажется «солидным» — а тот, который <strong>сделаешь до конца этой недели</strong>. На 100+ запусках я видела одно: несовершенный продукт, который вышел и продаётся, зарабатывает. Идеальный, который три месяца доделывается — нет.</div>
   </div>
 
   <button class="next-btn" onclick="scrollToSection('myths')">Что мешает начать &nbsp;→</button>
@@ -667,7 +705,7 @@
     </div>
     <div class="myth-row">
       <div class="myth-left">«Нет аудитории»</div>
-      <div class="myth-right">Первые продажи — через <strong>окружение</strong> и точечные публикации.</div>
+      <div class="myth-right">У тебя, скорее всего, уже есть небольшая аудитория — этого достаточно. Первые продажи идут через неё и личные сообщения, а <strong>не через миллион подписчиков</strong>.</div>
     </div>
     <div class="myth-row">
       <div class="myth-left">«Сначала нужно всё изучить»</div>
@@ -687,6 +725,7 @@
 
     <div class="cta-price">990 ₽</div>
     <div class="cta-price-note">один шаг — и есть не идея, а понимание</div>
+    <div class="cta-access">доступ навсегда</div>
 
     <ul class="cta-list">
       <li>Как собрать структуру продукта и описать его так, чтобы покупали</li>
@@ -695,7 +734,9 @@
       <li>Как автоматизировать процессы</li>
     </ul>
 
-    <a href="https://dinabezlica.github.io/minicours" class="cta-btn" id="course-link">Записаться на интенсив →</a>
+    <div class="cta-format">Закрытый Telegram-канал с уроками. Проходишь сама, в своём темпе — без чата, без созвонов.</div>
+
+    <a href="https://dinabezlica.github.io/minicours" class="cta-btn">Получить доступ →</a>
     <div class="cta-sub">После интенсива у тебя будет не идея продукта, а понимание, как его запустить и продать.</div>
   </div>
 
@@ -717,7 +758,7 @@
   }, { threshold: 0.1 });
   document.querySelectorAll('.section, #hero, .cta-section').forEach(el => observer.observe(el));
 
-  const sectionIds = ['hero','about','step1','step2','step3','myths','cta'];
+  const sectionIds = ['hero','about','author','step1','step2','step3','myths','cta'];
   function updateDots() {
     const dots = document.querySelectorAll('.nav-dot');
     let active = 0;
@@ -740,9 +781,6 @@
     document.querySelectorAll('.format-card').forEach(c => c.classList.remove('selected'));
     el.classList.add('selected');
   }
-
-  // ← Замени # на ссылку на курс
-  document.getElementById('course-link').href = 'https://dinabezlica.github.io/minicours';
 </script>
 
 </body>
